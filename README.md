@@ -27,6 +27,14 @@ Both SACCO and Town Council dashboards show the measures. The Town Council dashb
 
 User creation is performed by the deployed `user-admin` Edge Function. The initial Town Council Supervisor is created through the one-time `bootstrap-supervisor` function. Passwords are managed by Supabase Auth and are never stored in the application database.
 
+## Browser test URL
+
+The static application is currently served by the Supabase Edge Function:
+
+https://zkphaflcanlpershifsv.supabase.co/functions/v1/pdm-app
+
+The source of truth remains `index.html` in this repository. The deployment is refreshed from the committed file when the Edge Function is redeployed.
+
 ## First use
 1. Open the deployed GitHub Pages site.
 2. On the first setup screen, create the Town Council Supervisor with an official email and a strong password (12+ characters).
